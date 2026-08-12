@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>ExploreBosnia</title>
+    
+    <link href="https://api.mapbox.com/mapbox-gl-js/v3.8.0/mapbox-gl.css" rel="stylesheet">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="app-page">
+    <div class="app-container">
+        <header>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/app_logo.png" alt="ExploreBosnia Logo" 
+                         class="logo-small-img" onerror="this.src='https://placehold.co/44x44/2D6A4F/white?text=🌍'">
+                </a>
+                <span class="logo-text">ExploreBosnia</span>
+            </div>
+            <button class="new-chat-btn" id="newChatBtn">
+                <i class="fas fa-plus-circle"></i> New Chat
+            </button>
+        </header>
+
+        <section class="hero">
+            <h1 class="hero-title">Your AI Travel Guide to Bosnia</h1>
+        </section>
+
+        <section class="prompt-section">
+            <div class="prompt-container">
+                <textarea id="promptInput" class="prompt-input" rows="3" 
+                        placeholder="🔍 Describe your perfect experience in Bosnia...
+                        '"></textarea>
+                <button id="exploreBtn" class="explore-btn">
+                    <i class="fas fa-compass"></i> EXPLORE NOW
+                </button>
+            </div>
+        </section>
+
+        <section class="map-section">
+            <div id="map" class="map-container"></div>
+        </section>
+
+        <section id="resultSection" class="result-section hidden">
+            <!-- Results will be inserted here -->
+        </section>
+
+        <div id="matchesCounter" class="matches-counter"></div>
+
+        <div class="bottom-buttons">
+            <button id="showMoreBtn" class="bottom-btn">
+                <i class="fas fa-arrow-down"></i> Show More
+            </button>
+            <button id="shareBtn" class="bottom-btn">
+                <i class="fas fa-share-alt"></i> Share
+            </button>
+        </div>
+    </div>
+
+    <div id="toastMessage" class="toast-message"></div>
+
+    <script src="https://api.mapbox.com/mapbox-gl-js/v3.8.0/mapbox-gl.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
